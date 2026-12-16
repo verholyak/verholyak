@@ -2,7 +2,7 @@
 
 **DevOps Engineer · AWS Certified Solutions Architect – Associate** · Lviv, Ukraine · open to remote
 
-5+ years running production AWS infrastructure for a large global enterprise in automotive mapping, plus 15+ years in IT infrastructure overall.
+5+ years running production AWS infrastructure for a large global enterprise in automotive mapping, plus 15+ years in IT overall.
 
 ### What I do
 
